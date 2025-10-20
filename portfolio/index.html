@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Joseph Bend - Art Educator Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Header -->
+<header>
+  <h1>Joseph Bend</h1>
+  <nav>
+    <ul class="nav-links">
+      <li><a href="#about">About Me</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#personal-art">Personal Art</a></li>
+      <li><a href="#student-work">Students’ Work</a></li>
+      <li><a href="#lesson-plans">Lesson Plans</a></li>
+      <li><a href="#testimonials">Testimonials</a></li>
+      <li><a href="#resume">Resume & Contact</a></li>
+    </ul>
+    <div class="hamburger" id="floating-hamburger">
+      <div></div><div></div><div></div>
+    </div>
+  </nav>
+</header>
+
+<!-- About Me Section -->
+<section class="section" id="about">
+  <h2>About Me</h2>
+  <p>Joseph Bend is a K-12 and college art educator with experience teaching digital media, graphic design, printmaking, and computer art. Passionate about fostering creativity in students and producing professional artwork in personal practice.</p>
+</section>
+
+<!-- Experience Section -->
+<section class="section" id="experience">
+  <h2>Experience</h2>
+  <ul>
+    <li>3 years as a long-term substitute digital media teacher (high school)</li>
+    <li>3 years as adjunct instructor at an arts college for graphic design</li>
+    <li>High school level computer photo, general art, and printmaking courses</li>
+    <li>Created and implemented curriculum for kinetic typography video projects</li>
+  </ul>
+</section>
+
+<!-- Gallery Filter Buttons -->
+<section class="section" id="personal-art">
+  <h2>Personal Art</h2>
+  <div class="filter-buttons">
+    <button data-filter="all" class="active">All</button>
+    <button data-filter="personal">Personal Art</button>
+    <button data-filter="student">Student Work</button>
+  </div>
+
+  <!-- Gallery Grid -->
+  <div class="gallery">
+    <!-- Personal Art -->
+    <div class="art-card" data-category="personal">
+      <img src="images/art1.jpg" alt="Digital Painting - 2025">
+      <div class="overlay">Digital Painting - 2025</div>
+    </div>
+    <div class="art-card" data-category="personal">
+      <img src="images/art2.jpg" alt="Printmaking Piece - 2024">
+      <div class="overlay">Printmaking Piece - 2024</div>
+    </div>
+    <!-- Student Work -->
+    <div class="art-card" data-category="student">
+      <img src="images/student1.jpg" alt="Student Digital Art - Grade 11">
+      <div class="overlay">Student Digital Art - Grade 11</div>
+    </div>
+    <div class="art-card" data-category="student">
+      <img src="images/student2.jpg" alt="Student Kinetic Typography Project">
+      <div class="overlay">Student Kinetic Typography Project</div>
+    </div>
+  </div>
+</section>
+
+<!-- Lesson Plans Section -->
+<section class="section" id="lesson-plans">
+  <h2>Lesson Plans</h2>
+  <div class="lesson-grid">
+    <div class="lesson-card">
+      <img src="images/lesson1.jpg" alt="Lesson Plan Thumbnail">
+      <h3>Digital Media Basics - Grade 9</h3>
+      <p>Introduction to Photoshop and Illustrator. <a href="lesson-plans/lesson1.pdf" target="_blank">Download PDF</a></p>
+    </div>
+    <div class="lesson-card">
+      <img src="images/lesson2.jpg" alt="Lesson Plan Thumbnail">
+      <h3>Kinetic Typography Project - High School</h3>
+      <p>Students create animated text videos. <a href="lesson-plans/lesson2.pdf" target="_blank">Download PDF</a></p>
+    </div>
+  </div>
+</section>
+
+<!-- Testimonials Section -->
+<section class="section" id="testimonials">
+  <h2>Testimonials</h2>
+  <div class="testimonial-carousel">
+    <div class="testimonial active">“Joseph is an inspiring teacher. His digital media classes bring out the best in students.” – Student</div>
+    <div class="testimonial">“The curriculum is thoughtfully designed and engaging for all grade levels.” – Colleague</div>
+    <div class="testimonial">“My students loved the kinetic typography project – a highlight of the year!” – Parent</div>
+  </div>
+</section>
+
+<!-- Resume Section -->
+<section class="section" id="resume">
+  <h2>Resume & Contact</h2>
+  <p>Download my full resume: <a href="resume.pdf" target="_blank">PDF</a></p>
+  <p>Email: <a href="mailto:your.email@example.com">your.email@example.com</a></p>
+</section>
+
+<!-- Floating Hamburger Menu (for all screens) -->
+<div id="floating-menu">
+  <ul class="floating-nav" id="floating-nav">
+    <li><a href="#about">About Me</a></li>
+    <li><a href="#experience">Experience</a></li>
+    <li><a href="#personal-art">Personal Art</a></li>
+    <li><a href="#student-work">Students’ Work</a></li>
+    <li><a href="#lesson-plans">Lesson Plans</a></li>
+    <li><a href="#testimonials">Testimonials</a></li>
+    <li><a href="#resume">Resume & Contact</a></li>
+  </ul>
+</div>
+
+<!-- Lightbox Modal -->
+<div id="lightbox" class="lightbox">
+  <span class="close">&times;</span>
+  <span class="prev">&#10094;</span>
+  <img class="lightbox-content" id="lightbox-img" alt="Artwork">
+  <span class="next">&#10095;</span>
+  <div id="caption"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
